@@ -72,6 +72,6 @@ Only publicly disclosed, verifiable work is listed here.
 
 | Event | Result | Role or handle |
 | --- | --- | --- |
-| [2026 Layer7 CTF](https://ctf.layer7.kr/) | **4th place** in the General Division | `hatae` |
-| [2026 AI Cyber Defense Contest (ACDC)](https://www.kisa.or.kr/401/form?postSeq=3780) | **Qualified for the finals** (8th in qualifiers) | Team captain (`연쇄사랑범`) |
-| FIESTA 2026 (in-house CTF) | **4th place** | Captain of the two-person team `젬민이` |
+| [2026 Layer7 CTF](https://ctf.layer7.kr/) | **4th place** in the General Division | Competitor (`hatae`) |
+| [2026 AI Cyber Defense Contest (ACDC)](https://www.kisa.or.kr/401/form?postSeq=3780) | **Qualified for the finals** (8th in qualifiers) | Team Captain (`연쇄사랑범 강호빈`, 4 members) |
+| FIESTA 2026 (in-house CTF) | **4th place** | Team Captain (`젬민이`, 2 members) |
