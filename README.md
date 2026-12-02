@@ -67,3 +67,11 @@ Selected public advisories with researcher credit. Severity labels and fixed ver
 CVE publication, researcher credit, advisory severity and fixed-version fields verified on **2026-11-12**. The CVE table includes Reporter and Finder credits; Epson records retain their team attribution.
 
 Only publicly disclosed, verifiable work is listed here.
+
+## CTF Results
+
+| Event | Result | Role or handle |
+| --- | --- | --- |
+| [2026 Layer7 CTF](https://ctf.layer7.kr/) | **4th place** in the General Division | `hatae` |
+| [2026 AI Cyber Defense Contest (ACDC)](https://www.kisa.or.kr/401/form?postSeq=3780) | **Qualified for the finals** (8th in qualifiers) | Team captain (`연쇄사랑범`) |
+| FIESTA 2026 (in-house CTF) | **4th place** | Captain of the two-person team `젬민이` |
