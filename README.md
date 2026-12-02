@@ -6,27 +6,29 @@ Publicly verifiable vulnerability research by **Tae-Hoon Ha (hataehoon)**. Publi
 
 **19 published CVEs:** 16 with Reporter/Finder credit and three from Epson team research.
 
-| CVE / case page | Project | Attribution | Official CVE record |
-| --- | --- | --- | --- |
-| [CVE-2026-118196](https://lists.apache.org/thread/2x7c9741d50xw3o10h92rk19cr55trof) | Apache Allura | Reporter (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118196.json) |
-| [CVE-2026-109411](https://www.samba.org/samba/security/CVE-2026-109411.html) | Samba | Reporter (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/109xxx/CVE-2026-109411.json) |
-| [CVE-2026-118489](https://github.com/vert-x3/vertx-web/security/advisories/GHSA-xh2g-9hw9-mvp3) | Eclipse Vert.x | Finder (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118489.json) |
-| [CVE-2026-111822](https://lists.apache.org/thread/b5gop0kwsm4sr1pgdrfcd14q8hx942j5) | Apache ActiveMQ Classic | Finder (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/111xxx/CVE-2026-111822.json) |
-| [CVE-2026-84161](https://github.com/Ericsson/codechecker/security/advisories/GHSA-w57m-6g36-jjwv) | Ericsson CodeChecker | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/84xxx/CVE-2026-84161.json) |
-| [CVE-2026-111453](https://lists.apache.org/thread/z212137tkfobdgl0hnos7qg6w6r1mxw5) | Apache Airflow | Finder (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/111xxx/CVE-2026-111453.json) |
-| [CVE-2026-116192](https://github.com/rclone/rclone/security/advisories/GHSA-xqmq-v4wj-rw5m) | rclone | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/116xxx/CVE-2026-116192.json) |
-| [CVE-2026-110860](https://github.com/gitpython-developers/GitPython/security/advisories/GHSA-gq48-pqfc-9p58) | GitPython | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/110xxx/CVE-2026-110860.json) |
-| [CVE-2026-100633](https://github.com/dpfkdlemtp/CVE-2026-100633) | SiYuan | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/100xxx/CVE-2026-100633.json) |
-| [CVE-2026-118405](https://lists.apache.org/thread/9d4nqgq2ox0g88n9gnng8dskshtp3dgo) | Apache Roller | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118405.json) |
-| [CVE-2026-118408](https://lists.apache.org/thread/kzm975k5qhdpwztdmbdfwlfwsd6vopw0) | Apache Roller | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118408.json) |
-| [CVE-2026-118409](https://lists.apache.org/thread/nf6c1qfdclkf61s3h8p8chf4y7ztjlwd) | Apache Roller | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118409.json) |
-| [CVE-2026-118410](https://lists.apache.org/thread/oy4wv2d7sy9p9kl9nnvvfsjlgsk8bnco) | Apache Roller | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118410.json) |
-| [CVE-2026-118411](https://lists.apache.org/thread/q2h1r9v5qqofxh8qds58dtqrhf85ll60) | Apache Roller | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118411.json) |
-| [CVE-2026-118412](https://lists.apache.org/thread/lmlcrh06ynr0tfgg2f7vwh3h9gr7b1cs) | Apache Roller | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118412.json) |
-| [CVE-2026-123765](https://lists.apache.org/thread.html/ddvvg034rwqpnsqz8sw0rldyqqoh9c92) | Apache Sling XSS | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/123xxx/CVE-2026-123765.json) |
-| [CVE-2021-43716](https://github.com/dpfkdlemtp/CVE-2021-43716) | Epson EH-TW5350 | B-BEAM-BOB team research | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/43xxx/CVE-2021-43716.json) |
-| [CVE-2021-43717](https://github.com/dpfkdlemtp/CVE-2021-43717) | Epson EH-TW5350 | B-BEAM-BOB team research | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/43xxx/CVE-2021-43717.json) |
-| [CVE-2021-43718](https://github.com/dpfkdlemtp/CVE-2021-43718) | Epson EH-TW5350 | B-BEAM-BOB team research | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/43xxx/CVE-2021-43718.json) |
+| CVE / case page | Project | Severity | Attribution | Official CVE record |
+| --- | --- | --- | --- | --- |
+| [CVE-2026-118196](https://lists.apache.org/thread/2x7c9741d50xw3o10h92rk19cr55trof) | Apache Allura | Critical | Reporter (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118196.json) |
+| [CVE-2026-109411](https://www.samba.org/samba/security/CVE-2026-109411.html) | Samba | High | Reporter (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/109xxx/CVE-2026-109411.json) |
+| [CVE-2026-118489](https://github.com/vert-x3/vertx-web/security/advisories/GHSA-xh2g-9hw9-mvp3) | Eclipse Vert.x | High | Finder (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118489.json) |
+| [CVE-2026-111822](https://lists.apache.org/thread/b5gop0kwsm4sr1pgdrfcd14q8hx942j5) | Apache ActiveMQ Classic | Important | Finder (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/111xxx/CVE-2026-111822.json) |
+| [CVE-2026-84161](https://github.com/Ericsson/codechecker/security/advisories/GHSA-w57m-6g36-jjwv) | Ericsson CodeChecker | Moderate | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/84xxx/CVE-2026-84161.json) |
+| [CVE-2026-111453](https://lists.apache.org/thread/z212137tkfobdgl0hnos7qg6w6r1mxw5) | Apache Airflow | Low | Finder (`hataehoon`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/111xxx/CVE-2026-111453.json) |
+| [CVE-2026-116192](https://github.com/rclone/rclone/security/advisories/GHSA-xqmq-v4wj-rw5m) | rclone | Moderate | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/116xxx/CVE-2026-116192.json) |
+| [CVE-2026-110860](https://github.com/gitpython-developers/GitPython/security/advisories/GHSA-gq48-pqfc-9p58) | GitPython | Moderate | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/110xxx/CVE-2026-110860.json) |
+| [CVE-2026-100633](https://github.com/dpfkdlemtp/CVE-2026-100633) | SiYuan | Moderate | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/100xxx/CVE-2026-100633.json) |
+| [CVE-2026-118405](https://lists.apache.org/thread/9d4nqgq2ox0g88n9gnng8dskshtp3dgo) | Apache Roller | Low | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118405.json) |
+| [CVE-2026-118408](https://lists.apache.org/thread/kzm975k5qhdpwztdmbdfwlfwsd6vopw0) | Apache Roller | Moderate | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118408.json) |
+| [CVE-2026-118409](https://lists.apache.org/thread/nf6c1qfdclkf61s3h8p8chf4y7ztjlwd) | Apache Roller | Moderate | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118409.json) |
+| [CVE-2026-118410](https://lists.apache.org/thread/oy4wv2d7sy9p9kl9nnvvfsjlgsk8bnco) | Apache Roller | Low | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118410.json) |
+| [CVE-2026-118411](https://lists.apache.org/thread/q2h1r9v5qqofxh8qds58dtqrhf85ll60) | Apache Roller | Important | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118411.json) |
+| [CVE-2026-118412](https://lists.apache.org/thread/lmlcrh06ynr0tfgg2f7vwh3h9gr7b1cs) | Apache Roller | Low | Finder (`hataehoon` / `dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/118xxx/CVE-2026-118412.json) |
+| [CVE-2026-123765](https://lists.apache.org/thread.html/ddvvg034rwqpnsqz8sw0rldyqqoh9c92) | Apache Sling XSS | Low | Reporter (`dpfkdlemtp`) | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/123xxx/CVE-2026-123765.json) |
+| [CVE-2021-43716](https://github.com/dpfkdlemtp/CVE-2021-43716) | Epson EH-TW5350 | Critical (CISA ADP) | B-BEAM-BOB team research | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/43xxx/CVE-2021-43716.json) |
+| [CVE-2021-43717](https://github.com/dpfkdlemtp/CVE-2021-43717) | Epson EH-TW5350 | Critical (CISA ADP) | B-BEAM-BOB team research | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/43xxx/CVE-2021-43717.json) |
+| [CVE-2021-43718](https://github.com/dpfkdlemtp/CVE-2021-43718) | Epson EH-TW5350 | Medium (CISA ADP) | B-BEAM-BOB team research | [CVE record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2021/43xxx/CVE-2021-43718.json) |
+
+Severity follows the project advisories. Epson ratings come from CISA ADP in the linked CVE records.
 
 The three Epson CVEs came from **one team research project**. The [original team advisory collection](https://github.com/dpfkdlemtp/epson-eh-tw5350-advisories) is the canonical reference linked by those CVE records and lists Tae-Hoon Ha among the researchers.
 
