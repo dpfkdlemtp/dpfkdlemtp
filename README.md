@@ -74,6 +74,7 @@ Only publicly disclosed, verifiable work is listed here.
 
 | Event | Result | Role or handle |
 | --- | --- | --- |
+| [BackdoorCTF 2026](https://backdoor.infoseciitr.in/) | **4th place** in the Open (LLM-Assisted) Division | Team Member (`TEST`, 4 members) |
 | [2026 Layer7 CTF](https://ctf.layer7.kr/) | **4th place** in the General Division | Competitor (`hatae`) |
 | [2026 AI Cyber Defense Contest (ACDC)](https://www.kisa.or.kr/401/form?postSeq=3780) | **6th place** in the General Division finals | Team Captain (`연쇄사랑범 강호빈`, 4 members) |
 | FIESTA 2026 (in-house CTF) | **4th place** | Team Captain (`젬민이`, 2 members) |
